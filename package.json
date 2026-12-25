@@ -1,5 +1,5 @@
 {
-  "name": "tmp-app",
+  "name": "meena-home-care-nursing",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,6 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@fontsource/lora": "^5.3.1",
+    "@fontsource/noto-sans-kannada": "^5.3.1",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "lucide-react": "^1.96.0",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
